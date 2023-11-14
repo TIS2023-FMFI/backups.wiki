@@ -4,3 +4,4 @@ Attendants:  Joseph, Ana, Asier
 * Review the comments done by the teacher
 * Try to improve the wiki
 * Make the necessary improvements on the document
+* Create the project in Eclipse, and link it with the repository in order to start coding
