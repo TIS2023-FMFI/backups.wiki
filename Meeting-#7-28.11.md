@@ -1,4 +1,4 @@
-Attendants: Joseph, Ana, Asier
+Date: 28.11.2023 Attendants: Joseph, Ana, Asier
 
 # Agenda
 
